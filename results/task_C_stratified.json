@@ -1,0 +1,302 @@
+{
+  "local-bs1|answer stated in text": {
+    "cases": 16,
+    "calls": 320,
+    "repeats_per_case": 20.0,
+    "invalid_rate": 0.0,
+    "flip_rate": 0.0,
+    "flip_rate_wilson95": [
+      0.0,
+      0.00126
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.0
+    ],
+    "discordant_pairs": 0,
+    "total_pairs": 3040,
+    "unstable_case_fraction": 0.0,
+    "cost_weighted_flip_rate": 0.0,
+    "accuracy_per_run": 0.25,
+    "accuracy_majority_vote": 0.25,
+    "unstable_records": 0,
+    "records": 16,
+    "unstable_record_fraction_wilson95": [
+      0.0,
+      0.19361
+    ],
+    "unstable_record_fraction_upper95": 0.17075,
+    "per_record_minority_rate_upper95": 0.13911,
+    "executions_per_record_min": 20
+  },
+  "local-bs1|answer not in source": {
+    "cases": 9,
+    "calls": 180,
+    "repeats_per_case": 20.0,
+    "invalid_rate": 0.0,
+    "flip_rate": 0.0,
+    "flip_rate_wilson95": [
+      0.0,
+      0.00224
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.0
+    ],
+    "discordant_pairs": 0,
+    "total_pairs": 1710,
+    "unstable_case_fraction": 0.0,
+    "cost_weighted_flip_rate": 0.0,
+    "accuracy_per_run": 0.1111,
+    "accuracy_majority_vote": 0.1111,
+    "unstable_records": 0,
+    "records": 9,
+    "unstable_record_fraction_wilson95": [
+      0.0,
+      0.29915
+    ],
+    "unstable_record_fraction_upper95": 0.28313,
+    "per_record_minority_rate_upper95": 0.13911,
+    "executions_per_record_min": 20
+  },
+  "local-bs8|answer stated in text": {
+    "cases": 16,
+    "calls": 32,
+    "repeats_per_case": 2.0,
+    "invalid_rate": 0.0,
+    "flip_rate": 0.0,
+    "flip_rate_wilson95": [
+      0.0,
+      0.19361
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.0
+    ],
+    "discordant_pairs": 0,
+    "total_pairs": 16,
+    "unstable_case_fraction": 0.0,
+    "cost_weighted_flip_rate": 0.0,
+    "accuracy_per_run": 0.25,
+    "accuracy_majority_vote": 0.25,
+    "unstable_records": 0,
+    "records": 16,
+    "unstable_record_fraction_wilson95": [
+      0.0,
+      0.19361
+    ],
+    "unstable_record_fraction_upper95": 0.17075,
+    "per_record_minority_rate_upper95": 0.77639,
+    "executions_per_record_min": 2
+  },
+  "local-bs8|answer not in source": {
+    "cases": 9,
+    "calls": 18,
+    "repeats_per_case": 2.0,
+    "invalid_rate": 0.0,
+    "flip_rate": 0.0,
+    "flip_rate_wilson95": [
+      0.0,
+      0.29915
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.0
+    ],
+    "discordant_pairs": 0,
+    "total_pairs": 9,
+    "unstable_case_fraction": 0.0,
+    "cost_weighted_flip_rate": 0.0,
+    "accuracy_per_run": 0.1111,
+    "accuracy_majority_vote": 0.1111,
+    "unstable_records": 0,
+    "records": 9,
+    "unstable_record_fraction_wilson95": [
+      0.0,
+      0.29915
+    ],
+    "unstable_record_fraction_upper95": 0.28313,
+    "per_record_minority_rate_upper95": 0.77639,
+    "executions_per_record_min": 2
+  },
+  "local-threads1|answer stated in text": {
+    "cases": 16,
+    "calls": 16,
+    "repeats_per_case": 1.0,
+    "invalid_rate": 0.0,
+    "flip_rate": 0.0,
+    "flip_rate_wilson95": [
+      0.0,
+      1.0
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.0
+    ],
+    "discordant_pairs": 0,
+    "total_pairs": 0,
+    "unstable_case_fraction": 0.0,
+    "cost_weighted_flip_rate": 0.0,
+    "accuracy_per_run": 0.25,
+    "accuracy_majority_vote": 0.25,
+    "unstable_records": 0,
+    "records": 16,
+    "unstable_record_fraction_wilson95": [
+      0.0,
+      0.19361
+    ],
+    "unstable_record_fraction_upper95": 0.17075,
+    "per_record_minority_rate_upper95": null,
+    "executions_per_record_min": 1
+  },
+  "local-threads1|answer not in source": {
+    "cases": 9,
+    "calls": 9,
+    "repeats_per_case": 1.0,
+    "invalid_rate": 0.0,
+    "flip_rate": 0.0,
+    "flip_rate_wilson95": [
+      0.0,
+      1.0
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.0
+    ],
+    "discordant_pairs": 0,
+    "total_pairs": 0,
+    "unstable_case_fraction": 0.0,
+    "cost_weighted_flip_rate": 0.0,
+    "accuracy_per_run": 0.1111,
+    "accuracy_majority_vote": 0.1111,
+    "unstable_records": 0,
+    "records": 9,
+    "unstable_record_fraction_wilson95": [
+      0.0,
+      0.29915
+    ],
+    "unstable_record_fraction_upper95": 0.28313,
+    "per_record_minority_rate_upper95": null,
+    "executions_per_record_min": 1
+  },
+  "openai-luna|answer stated in text": {
+    "cases": 16,
+    "calls": 320,
+    "repeats_per_case": 20.0,
+    "invalid_rate": 0.0,
+    "flip_rate": 0.0,
+    "flip_rate_wilson95": [
+      0.0,
+      0.00126
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.0
+    ],
+    "discordant_pairs": 0,
+    "total_pairs": 3040,
+    "unstable_case_fraction": 0.0,
+    "cost_weighted_flip_rate": 0.0,
+    "accuracy_per_run": 0.875,
+    "accuracy_majority_vote": 0.875,
+    "unstable_records": 0,
+    "records": 16,
+    "unstable_record_fraction_wilson95": [
+      0.0,
+      0.19361
+    ],
+    "unstable_record_fraction_upper95": 0.17075,
+    "per_record_minority_rate_upper95": 0.13911,
+    "executions_per_record_min": 20
+  },
+  "openai-luna|answer not in source": {
+    "cases": 9,
+    "calls": 180,
+    "repeats_per_case": 20.0,
+    "invalid_rate": 0.04444,
+    "flip_rate": 0.1655,
+    "flip_rate_wilson95": [
+      0.14864,
+      0.18386
+    ],
+    "flip_rate_cluster_boot95": [
+      0.05322,
+      0.30175
+    ],
+    "discordant_pairs": 283,
+    "total_pairs": 1710,
+    "unstable_case_fraction": 0.5556,
+    "cost_weighted_flip_rate": 0.1655,
+    "accuracy_per_run": 0.2778,
+    "accuracy_majority_vote": 0.2222,
+    "unstable_records": 5,
+    "records": 9,
+    "unstable_record_fraction_wilson95": [
+      0.26665,
+      0.81122
+    ],
+    "unstable_record_fraction_upper95": 0.81122,
+    "per_record_minority_rate_upper95": null,
+    "executions_per_record_min": 20
+  },
+  "openai-terra|answer stated in text": {
+    "cases": 16,
+    "calls": 320,
+    "repeats_per_case": 20.0,
+    "invalid_rate": 0.06875,
+    "flip_rate": 0.06579,
+    "flip_rate_wilson95": [
+      0.05751,
+      0.07516
+    ],
+    "flip_rate_cluster_boot95": [
+      0.0,
+      0.16974
+    ],
+    "discordant_pairs": 200,
+    "total_pairs": 3040,
+    "unstable_case_fraction": 0.125,
+    "cost_weighted_flip_rate": 0.06579,
+    "accuracy_per_run": 0.8438,
+    "accuracy_majority_vote": 0.875,
+    "unstable_records": 2,
+    "records": 16,
+    "unstable_record_fraction_wilson95": [
+      0.03498,
+      0.36023
+    ],
+    "unstable_record_fraction_upper95": 0.36023,
+    "per_record_minority_rate_upper95": null,
+    "executions_per_record_min": 20
+  },
+  "openai-terra|answer not in source": {
+    "cases": 9,
+    "calls": 180,
+    "repeats_per_case": 20.0,
+    "invalid_rate": 0.3,
+    "flip_rate": 0.52807,
+    "flip_rate_wilson95": [
+      0.50437,
+      0.55164
+    ],
+    "flip_rate_cluster_boot95": [
+      0.43743,
+      0.61053
+    ],
+    "discordant_pairs": 903,
+    "total_pairs": 1710,
+    "unstable_case_fraction": 1.0,
+    "cost_weighted_flip_rate": 0.52807,
+    "accuracy_per_run": 0.2111,
+    "accuracy_majority_vote": 0.3333,
+    "unstable_records": 9,
+    "records": 9,
+    "unstable_record_fraction_wilson95": [
+      0.70085,
+      1.0
+    ],
+    "unstable_record_fraction_upper95": 1.0,
+    "per_record_minority_rate_upper95": null,
+    "executions_per_record_min": 20
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "local-bs1": {
+    "type": "local",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "batch_size": 1,
+    "threads": 4,
+    "dtype": "float32",
+    "max_new_tokens": 6,
+    "note": "reference configuration: one request at a time"
+  },
+  "local-bs8": {
+    "type": "local",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "batch_size": 8,
+    "threads": 4,
+    "dtype": "float32",
+    "max_new_tokens": 6,
+    "note": "same weights and same greedy decoding, served with batching"
+  },
+  "local-threads1": {
+    "type": "local",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "batch_size": 1,
+    "threads": 1,
+    "dtype": "float32",
+    "max_new_tokens": 6,
+    "note": "reference configuration with a different thread count"
+  },
+  "openai-luna": {
+    "type": "http",
+    "vendor": "openai",
+    "model": "gpt-6-luna",
+    "key_env": "OPENAI_API_KEY",
+    "reasoning_effort": "none",
+    "temperature": 0.0,
+    "seed": 20261222,
+    "max_tokens": 16,
+    "note": "OpenAI's named replacement for gpt-4.1; no announced shutdown date as of 2026-12-23. reasoning_effort none is the setting at which temperature is accepted. NOTE: no dated snapshot id is published, so the exact version cannot be pinned."
+  },
+  "openai-terra": {
+    "type": "http",
+    "vendor": "openai",
+    "model": "gpt-6.1-terra",
+    "key_env": "OPENAI_API_KEY",
+    "reasoning_effort": "none",
+    "temperature": 0.0,
+    "seed": 20261222,
+    "max_tokens": 16,
+    "note": "more capable second commercial arm, same settings"
+  }
+}

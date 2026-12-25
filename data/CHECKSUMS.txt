@@ -1,0 +1,5 @@
+# SHA-256 of the frozen qualification sets, pulled 2026-12-22
+e317c6dd12f592d477a69d680eaaa39a2636e7f8c08a8b3e10294d5f1294da2e  data/tasks/A_seriousness.jsonl
+884c7b2d36098ec9e2f673b5d0c98b826b5d2fc3386ca8d59653515f67d3a3c1  data/tasks/B_expectedness.jsonl
+def21bb059030ccd8f13cc8316652e8145fcbbd494b1af2c09c69c24ecc3ccaa  data/tasks/C_minimum_age.jsonl
+e939c4f5d46a94a072db66488fe9e7d3de4bb27eef5c3f1b5a40b3b15414360e  data/tasks/D_boxed_warning.jsonl
